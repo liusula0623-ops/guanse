@@ -1,0 +1,13 @@
+{
+  "name": "guanse-live-perception",
+  "version": "1.0.0",
+  "private": true,
+  "description": "打开即调用摄像头的移动端实时亮度与七色主色感知页面",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test tests/perception.test.cjs"
+  }
+}

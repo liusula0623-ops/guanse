@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0B0A0E" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="打开网页即可调用摄像头，实时识别画面亮度与七种主要颜色，并用文字持续反馈。"
+    />
+    <title>观色 · 实时画面感知</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230B0A0E'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23FFD84D' stroke-width='7'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23FF5C63' stroke-width='7' stroke-dasharray='38 100'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%235C8DFF' stroke-width='7' stroke-dasharray='30 110' stroke-dashoffset='-44'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" id="app" data-camera="loading">
+      <div class="camera-bg" aria-hidden="true">
+        <video
+          class="camera"
+          id="camera"
+          autoplay
+          muted
+          playsinline
+          disablepictureinpicture
+        ></video>
+        <div class="camera-scrim"></div>
+      </div>
+
+      <header class="topbar">
+        <h1 class="brand" aria-label="观色">
+          <svg
+            class="brand-mark"
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            aria-hidden="true"
+            fill="none"
+          >
+            <circle
+              cx="12"
+              cy="12"
+              r="8.2"
+              stroke="currentColor"
+              stroke-width="1.6"
+            />
+            <circle cx="12" cy="12" r="3.2" fill="currentColor" />
+            <path
+              d="M12 3.8v2.1M20.2 12h-2.1M12 20.2v-2.1M3.8 12h2.1"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span>观色</span>
+        </h1>
+
+        <div class="live-pill" id="livePill" data-state="loading">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span class="live-label" id="liveLabel">正在连接</span>
+        </div>
+      </header>
+
+      <section
+        class="camera-gate"
+        id="cameraGate"
+        data-state="loading"
+        aria-label="摄像头状态"
+      >
+        <div class="gate-orb" id="gateOrb" aria-hidden="true">
+          <svg
+            viewBox="0 0 32 32"
+            width="31"
+            height="31"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5.8 11.6h3.1l1.7-2.7h10.8l1.7 2.7h3.1a2.2 2.2 0 0 1 2.2 2.2v9.3a2.2 2.2 0 0 1-2.2 2.2H5.8a2.2 2.2 0 0 1-2.2-2.2v-9.3a2.2 2.2 0 0 1 2.2-2.2Z" />
+            <circle cx="16" cy="18.4" r="4.1" />
+          </svg>
+        </div>
+        <h2 class="gate-title" id="gateTitle">正在开启摄像头</h2>
+        <p class="gate-copy" id="gateCopy">
+          请允许浏览器访问摄像头 画面仅在本机分析，不会上传
+        </p>
+        <button class="gate-action" id="gateAction" type="button" hidden>
+          重新开启
+        </button>
+      </section>
+
+      <section class="dashboard" aria-label="实时画面亮度与颜色分析">
+        <div class="feedback-head">
+          <span class="feedback-label">
+            <span class="feedback-mark" aria-hidden="true"></span>
+            实时反馈
+          </span>
+          <span class="feedback-meta" id="feedbackMeta">准备中</span>
+        </div>
+
+        <p class="feedback-text" id="feedbackText">正在读取画面…</p>
+
+        <div class="metrics">
+          <article class="metric metric--light">
+            <div class="metric-head">
+              <span class="metric-label">亮度</span>
+              <span class="metric-tag" id="brightnessTag">— / 5 档</span>
+            </div>
+            <div class="brightness-row">
+              <span class="brightness-number" id="brightnessValue">--</span>
+              <span class="brightness-unit">/100</span>
+            </div>
+            <div
+              class="light-meter"
+              id="lightMeter"
+              role="meter"
+              aria-label="画面亮度"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+              aria-valuetext="等待画面"
+            ></div>
+          </article>
+
+          <article class="metric metric--color">
+            <div class="metric-head">
+              <span class="metric-label">主要颜色</span>
+            </div>
+            <div class="color-row">
+              <span class="swatch" id="swatch" aria-hidden="true"></span>
+              <span class="color-name" id="colorName">—</span>
+            </div>
+            <div class="color-meta" id="colorMeta">等待画面</div>
+          </article>
+        </div>
+
+        <div class="palette-head">
+          <span class="palette-label">七色分布</span>
+          <span class="palette-hint" id="paletteHint">彩色区域</span>
+        </div>
+        <div
+          class="palette"
+          id="palette"
+          role="img"
+          aria-label="七种颜色占比"
+        ></div>
+
+        <p
+          class="sr-only"
+          id="srStatus"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        ></p>
+      </section>
+    </main>
+
+    <noscript>
+      <div class="no-script">需要启用 JavaScript 才能调用摄像头并分析画面。</div>
+    </noscript>
+
+    <script src="perception.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
