@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="shellCream" x1="0" y1="1" x2="0.8" y2="0">
+      <stop offset="0" stop-color="#D9B28C"/>
+      <stop offset="0.55" stop-color="#EBCAA9"/>
+      <stop offset="1" stop-color="#F5E4CD"/>
+    </linearGradient>
+  </defs>
+  <path d="M90 160 C34 148 12 110 24 68 C36 30 66 14 90 36 C114 14 144 30 156 68 C168 110 146 148 90 160 Z" fill="url(#shellCream)"/>
+  <path d="M90 156 C48 144 30 112 38 80 C48 44 74 30 90 48 C106 30 132 44 142 80 C150 112 132 144 90 156 Z" fill="#E0B694" opacity="0.55"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M90 154 L50 48" stroke="#F5E8D7" stroke-width="4" opacity="0.6"/>
+    <path d="M90 154 L74 34" stroke="#F5E8D7" stroke-width="4" opacity="0.55"/>
+    <path d="M90 154 L106 34" stroke="#F5E8D7" stroke-width="4" opacity="0.55"/>
+    <path d="M90 154 L130 48" stroke="#F5E8D7" stroke-width="4" opacity="0.6"/>
+    <path d="M90 154 L24 84" stroke="#C58E6C" stroke-width="5" opacity="0.24"/>
+    <path d="M90 154 L156 84" stroke="#C58E6C" stroke-width="5" opacity="0.24"/>
+    <path d="M56 72 C70 60 82 55 90 54 C100 55 112 60 124 72" stroke="#C98F6D" stroke-width="4" opacity="0.35"/>
+  </g>
+  <path d="M61 154 C72 143 81 136 90 134 C101 136 110 143 119 154 C103 162 78 162 61 154 Z" fill="#B46A55"/>
+  <path d="M74 154 C81 146 87 143 90 142 C95 143 101 146 106 154 C95 158 84 158 74 154 Z" fill="#D58A6C" opacity="0.75"/>
+  <g fill="#F7E9D5" opacity="0.6">
+    <circle cx="90" cy="115" r="3.2"/>
+    <circle cx="76" cy="94" r="2.5"/>
+    <circle cx="105" cy="94" r="2.5"/>
+    <circle cx="94" cy="70" r="2.2"/>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="640" viewBox="0 0 420 640">
+  <defs>
+    <linearGradient id="ribbonGreenMid" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0" stop-color="#326C5B"/>
+      <stop offset="0.65" stop-color="#5A967C"/>
+      <stop offset="1" stop-color="#8FB799"/>
+    </linearGradient>
+    <linearGradient id="ribbonGreenLeft" x1="0" y1="1" x2="0.2" y2="0">
+      <stop offset="0" stop-color="#24574F"/>
+      <stop offset="0.7" stop-color="#3F7A66"/>
+      <stop offset="1" stop-color="#619B82"/>
+    </linearGradient>
+    <linearGradient id="ribbonGreenRight" x1="1" y1="1" x2="0.5" y2="0">
+      <stop offset="0" stop-color="#255A51"/>
+      <stop offset="0.7" stop-color="#477F6A"/>
+      <stop offset="1" stop-color="#76A58B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- rear blades -->
+  <path d="M206 624 C172 520 120 414 96 212 C148 304 194 404 218 610 C219 617 214 623 206 624 Z" fill="#25574F"/>
+  <path d="M218 624 C245 510 306 407 336 186 C340 392 288 520 224 624 Z" fill="#2B6056"/>
+  <path d="M204 622 C170 500 132 400 128 286 C160 380 194 488 212 612 Z" fill="#2A5B52"/>
+
+  <!-- side leaves -->
+  <path d="M211 624 C183 517 150 376 170 74 C208 263 233 431 220 622 Z" fill="url(#ribbonGreenLeft)"/>
+  <path d="M216 624 C242 493 272 310 314 108 C322 310 288 495 226 624 Z" fill="url(#ribbonGreenRight)"/>
+
+  <!-- centre blades -->
+  <path d="M210 626 C192 484 198 273 238 24 C268 258 250 485 219 625 Z" fill="url(#ribbonGreenMid)"/>
+  <path d="M208 624 C184 494 168 338 156 154 C198 316 229 500 219 623 Z" fill="#4C8872"/>
+
+  <!-- highlights -->
+  <path d="M222 600 C204 456 211 280 238 52 C250 280 243 479 226 609 Z" fill="#A1C7AA" opacity="0.26"/>
+  <path d="M211 610 C207 442 192 300 175 104 C210 288 234 458 219 612 Z" fill="#B9D4B9" opacity="0.16"/>
+  <path d="M222 609 C247 468 274 329 305 148 C300 333 273 492 228 612 Z" fill="#9FC5A8" opacity="0.18"/>
+
+  <!-- veins and edge strokes -->
+  <g fill="none" stroke="#DCE7D0" stroke-linecap="round">
+    <path d="M211 612 C200 470 183 270 170 94" stroke-width="3" opacity="0.34"/>
+    <path d="M218 612 C226 465 240 271 238 44" stroke-width="3.2" opacity="0.38"/>
+    <path d="M224 610 C246 476 272 316 312 126" stroke-width="3" opacity="0.32"/>
+    <path d="M205 612 C179 494 131 394 98 234" stroke-width="2.6" opacity="0.24"/>
+    <path d="M219 612 C256 490 300 386 335 204" stroke-width="2.4" opacity="0.22"/>
+    <path d="M208 588 C185 478 162 339 157 172" stroke-width="2.2" opacity="0.28"/>
+  </g>
+  <g fill="none" stroke="#1D4A45" stroke-linecap="round" opacity="0.35">
+    <path d="M219 444 C222 432 226 418 232 404" stroke-width="2.2"/>
+    <path d="M202 388 C194 366 186 344 181 318" stroke-width="2"/>
+    <path d="M255 357 C266 339 275 320 282 298" stroke-width="2"/>
+    <path d="M181 532 C169 502 155 472 141 444" stroke-width="2.2"/>
+  </g>
+
+  <!-- small front leaves -->
+  <path d="M206 624 C192 568 180 500 176 432 C198 508 216 568 218 624 Z" fill="#7FAA8E"/>
+  <path d="M218 624 C230 566 242 516 254 470 C248 534 236 588 224 624 Z" fill="#5E977E"/>
+  <path d="M209 624 C193 533 153 445 134 354 C174 445 212 525 220 620 Z" fill="#6BA086" opacity="0.86"/>
+
+  <!-- root cluster -->
+  <path d="M177 640 C182 610 194 596 212 596 C232 596 247 612 251 640 Z" fill="#163F3C"/>
+  <path d="M187 640 C191 618 200 607 213 607 C227 607 238 619 241 640 Z" fill="#3F7B65"/>
+</svg>

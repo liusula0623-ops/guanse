@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "notes": "Paths are relative to /assets/. Replace any sprite with your own transparent PNG or WebP, or edit scene placements to move, scale and reorder it. Keep anchor and aspect ratio in mind when swapping artwork.",
+  "background": {
+    "src": "background/reef_bg.webp",
+    "width": 1080,
+    "height": 1920
+  },
+  "sprites": {
+    "coral.branch": {
+      "kind": "coral",
+      "src": "coral/coral_branch.webp",
+      "fallback": "coral/coral_branch.png",
+      "width": 600,
+      "height": 780
+    },
+    "coral.fan": {
+      "kind": "coral",
+      "src": "coral/coral_fan.webp",
+      "width": 560,
+      "height": 720
+    },
+    "plant.kelp": {
+      "kind": "plant",
+      "src": "plants/kelp_tall.webp",
+      "width": 360,
+      "height": 1180
+    },
+    "plant.ribbon": {
+      "kind": "plant",
+      "src": "plants/ribbon_green.webp",
+      "altSrc": "plants/ribbon_red.webp",
+      "width": 420,
+      "height": 640
+    },
+    "fish.ember": {
+      "kind": "fish",
+      "src": "fish/ember_fish.webp",
+      "width": 640,
+      "height": 360
+    },
+    "fish.moon": {
+      "kind": "fish",
+      "src": "fish/moon_fish.webp",
+      "width": 640,
+      "height": 380
+    },
+    "fish.gold": {
+      "kind": "fish",
+      "src": "fish/gold_fish.webp",
+      "width": 640,
+      "height": 340
+    },
+    "decor.rock.left": {
+      "kind": "decor",
+      "src": "decor/rock_left.webp",
+      "width": 520,
+      "height": 330
+    },
+    "decor.rock.right": {
+      "kind": "decor",
+      "src": "decor/rock_right.webp",
+      "width": 480,
+      "height": 300
+    },
+    "decor.shell": {
+      "kind": "decor",
+      "src": "decor/shell_spiral.png",
+      "width": 180,
+      "height": 180
+    },
+    "decor.starfish": {
+      "kind": "decor",
+      "src": "decor/starfish.webp",
+      "width": 200,
+      "height": 200
+    }
+  },
+  "scene": {
+    "corals": [
+      {
+        "entity": "coral",
+        "sprite": "coral.branch",
+        "x": 0.31,
+        "y": 0.855,
+        "width": 0.45,
+        "layer": 3,
+        "sway": 0.012,
+        "breathe": 0.012,
+        "phase": 0.5
+      },
+      {
+        "entity": "coral",
+        "sprite": "coral.fan",
+        "x": 0.8,
+        "y": 0.848,
+        "width": 0.29,
+        "layer": 1,
+        "sway": 0.028,
+        "breathe": 0.014,
+        "phase": 2.1
+      }
+    ],
+    "plants": [
+      {
+        "entity": "kelp",
+        "species": "kelp",
+        "sprite": "plant.kelp",
+        "x": 0.94,
+        "y": 0.875,
+        "width": 0.15,
+        "layer": 1,
+        "sway": 0.055,
+        "phase": 1.0
+      },
+      {
+        "entity": "kelp",
+        "species": "kelp",
+        "sprite": "plant.kelp",
+        "x": 0.07,
+        "y": 0.885,
+        "width": 0.16,
+        "layer": 1,
+        "sway": 0.045,
+        "phase": 3.4
+      },
+      {
+        "entity": "ribbon",
+        "species": "ribbon",
+        "sprite": "plant.ribbon",
+        "x": 0.56,
+        "y": 0.865,
+        "width": 0.235,
+        "layer": 2,
+        "sway": 0.055,
+        "phase": 0.7
+      }
+    ],
+    "fish": [
+      {
+        "species": "ember",
+        "sprite": "fish.ember",
+        "width": 0.24
+      },
+      {
+        "species": "moon",
+        "sprite": "fish.moon",
+        "width": 0.215
+      },
+      {
+        "species": "gold",
+        "sprite": "fish.gold",
+        "width": 0.205
+      }
+    ],
+    "decor": [
+      {
+        "sprite": "decor.rock.left",
+        "x": 0.13,
+        "y": 0.888,
+        "width": 0.44,
+        "layer": 4
+      },
+      {
+        "sprite": "decor.rock.right",
+        "x": 0.92,
+        "y": 0.888,
+        "width": 0.34,
+        "layer": 4
+      },
+      {
+        "sprite": "decor.shell",
+        "x": 0.42,
+        "y": 0.877,
+        "width": 0.08,
+        "layer": 5
+      },
+      {
+        "sprite": "decor.starfish",
+        "x": 0.67,
+        "y": 0.873,
+        "width": 0.075,
+        "layer": 5
+      }
+    ]
+  }
+}

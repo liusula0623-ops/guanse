@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0.16" y2="1">
+      <stop offset="0" stop-color="#2C7077"/>
+      <stop offset="0.28" stop-color="#185565"/>
+      <stop offset="0.60" stop-color="#0C3B4B"/>
+      <stop offset="1" stop-color="#051D29"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.22" cy="0.04" r="0.82">
+      <stop offset="0" stop-color="#F8E8C6" stop-opacity="0.52"/>
+      <stop offset="0.36" stop-color="#B7D8C0" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#6EB3A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#F7E7C5" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#DCECDD" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#DCECDD" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floorA" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#0C3642"/>
+      <stop offset="1" stop-color="#061E29"/>
+    </linearGradient>
+    <linearGradient id="floorB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#082B36"/>
+      <stop offset="0.5" stop-color="#07242F"/>
+      <stop offset="1" stop-color="#041923"/>
+    </linearGradient>
+    <linearGradient id="edgeFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03141D" stop-opacity="0"/>
+      <stop offset="1" stop-color="#03141D" stop-opacity="0.58"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" seed="12" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0.93  0 0 0 0 0.88  0 0 0 0 0.78  0 0 0 0.10 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#water)"/>
+  <rect width="1080" height="1520" fill="url(#sun)"/>
+
+  <!-- surface shimmer -->
+  <g fill="none" stroke="#F5E8CC" stroke-linecap="round">
+    <path d="M-40 88 C 130 44 270 112 440 76 C 590 44 700 88 840 68 C 940 54 1010 70 1120 42" stroke-width="7" stroke-opacity="0.14"/>
+    <path d="M-30 138 C 150 102 260 150 430 122 C 600 94 740 136 890 112 C 980 98 1040 106 1110 88" stroke-width="4" stroke-opacity="0.10"/>
+    <path d="M40 32 C 190 12 300 46 470 24" stroke-width="3" stroke-opacity="0.16"/>
+  </g>
+
+  <!-- curtains of light -->
+  <g filter="url(#soft)">
+    <polygon points="210,-60 430,-60 670,1330 250,1420" fill="url(#ray)"/>
+    <polygon points="500,-80 590,-80 890,1090 630,1280" fill="url(#ray)" opacity="0.8"/>
+    <polygon points="-60,-20 90,-20 240,980 -10,1120" fill="url(#ray)" opacity="0.55"/>
+  </g>
+
+  <!-- far-water forms -->
+  <g fill="#9AC7B7" opacity="0.055">
+    <path d="M0 760 C 170 720 290 820 440 790 C 570 764 620 706 720 740 C 820 774 900 830 1080 780 L1080 940 C 900 986 790 916 650 912 C 490 908 380 990 250 950 C 150 918 80 902 0 926 Z"/>
+    <path d="M0 1020 C 180 970 300 1060 450 1030 C 620 996 740 1050 900 1010 C 980 992 1040 1004 1080 990 L1080 1090 C 970 1124 880 1082 740 1106 C 560 1136 440 1078 280 1110 C 160 1134 80 1100 0 1124 Z"/>
+  </g>
+
+  <!-- distant hazy reef -->
+  <g opacity="0.55">
+    <path d="M0 1410 C 90 1376 150 1370 228 1326 C 300 1286 352 1344 418 1292 C 492 1234 548 1288 610 1266 C 684 1240 744 1280 814 1314 C 896 1354 982 1318 1080 1300 L1080 1920 L0 1920 Z" fill="#0B3440"/>
+    <g fill="#0E3F4A" opacity="0.8">
+      <path d="M128 1400 C 132 1300 116 1240 150 1120 C 154 1240 168 1320 178 1400 Z"/>
+      <path d="M160 1400 C 160 1280 184 1230 190 1148 C 190 1260 200 1330 204 1400 Z"/>
+      <path d="M774 1330 C 760 1250 744 1220 742 1136 C 768 1218 794 1246 816 1310 Z"/>
+      <path d="M822 1338 C 814 1264 834 1218 838 1160 C 850 1244 866 1298 862 1338 Z"/>
+      <path d="M960 1324 C 948 1288 960 1248 982 1214 C 982 1272 1000 1298 1008 1328 Z"/>
+    </g>
+    <path d="M0 1490 C 170 1446 250 1472 400 1430 C 520 1396 600 1452 724 1408 C 834 1368 956 1430 1080 1400 L1080 1510 L0 1510 Z" fill="#0A303C" opacity="0.75"/>
+  </g>
+
+  <!-- sea floor terrain -->
+  <path d="M0 1620 C 96 1560 216 1574 330 1602 C 446 1630 514 1548 642 1546 C 764 1544 838 1608 956 1588 C 1012 1578 1050 1566 1080 1552 L1080 1920 L0 1920 Z" fill="url(#floorA)"/>
+  <path d="M0 1714 C 130 1654 260 1690 388 1696 C 518 1702 588 1668 732 1684 C 874 1700 972 1662 1080 1650 L1080 1920 L0 1920 Z" fill="url(#floorB)"/>
+  <path d="M0 1680 C 150 1634 286 1668 410 1670 C 554 1672 640 1626 762 1648 C 890 1672 984 1616 1080 1610" fill="none" stroke="#D4BC8C" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+  <path d="M0 1770 C 170 1738 302 1752 448 1772 C 598 1792 730 1748 880 1742 C 960 1738 1028 1724 1080 1710" fill="none" stroke="#5B8B88" stroke-opacity="0.14" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- quiet background reef details -->
+  <g opacity="0.55">
+    <path d="M270 1620 C 276 1532 256 1470 296 1394 C 292 1484 318 1550 317 1620 Z" fill="#0A2A36"/>
+    <path d="M304 1622 C 306 1540 330 1502 342 1442 C 342 1512 352 1574 350 1622 Z" fill="#0A2A36"/>
+    <path d="M668 1596 C 658 1506 634 1458 640 1372 C 664 1454 686 1512 704 1592 Z" fill="#071F2B"/>
+    <path d="M704 1598 C 700 1514 724 1474 730 1402 C 744 1484 760 1540 760 1598 Z" fill="#071F2B"/>
+    <path d="M1010 1604 C 990 1546 1006 1506 1024 1470 C 1022 1530 1044 1574 1050 1608 Z" fill="#071F2B"/>
+  </g>
+
+  <!-- small rocks and pebbles on the sea floor -->
+  <g>
+    <ellipse cx="512" cy="1678" rx="34" ry="15" fill="#051C27" opacity="0.7"/>
+    <ellipse cx="544" cy="1688" rx="16" ry="8" fill="#0A303B" opacity="0.75"/>
+    <ellipse cx="902" cy="1618" rx="24" ry="12" fill="#051C27" opacity="0.65"/>
+    <ellipse cx="146" cy="1710" rx="42" ry="16" fill="#041721" opacity="0.65"/>
+    <path d="M986 1740 l18 -8 18 8 -7 13 -22 1 Z" fill="#0A2B36" opacity="0.6"/>
+    <path d="M372 1730 l13 -7 18 5 -2 11 -20 2 Z" fill="#0B303B" opacity="0.55"/>
+  </g>
+
+  <!-- floating matter -->
+  <g fill="#F4E9D2">
+    <circle cx="140" cy="330" r="3.5" opacity="0.24"/>
+    <circle cx="280" cy="520" r="2.2" opacity="0.20"/>
+    <circle cx="420" cy="410" r="4.4" opacity="0.14"/>
+    <circle cx="620" cy="600" r="2.8" opacity="0.22"/>
+    <circle cx="760" cy="360" r="3.6" opacity="0.18"/>
+    <circle cx="900" cy="520" r="2.2" opacity="0.20"/>
+    <circle cx="180" cy="810" r="2.6" opacity="0.16"/>
+    <circle cx="480" cy="760" r="3.4" opacity="0.18"/>
+    <circle cx="700" cy="850" r="2.4" opacity="0.16"/>
+    <circle cx="960" cy="900" r="4" opacity="0.12"/>
+    <circle cx="340" cy="1110" r="2.3" opacity="0.16"/>
+    <circle cx="820" cy="1110" r="3.2" opacity="0.14"/>
+    <circle cx="100" cy="1180" r="2.2" opacity="0.16"/>
+    <circle cx="540" cy="1300" r="3" opacity="0.12"/>
+    <circle cx="930" cy="1260" r="2" opacity="0.16"/>
+    <circle cx="64" cy="560" r="1.8" opacity="0.25"/>
+    <circle cx="1016" cy="680" r="2.2" opacity="0.18"/>
+  </g>
+
+  <!-- foreground curtains -->
+  <path d="M0 1838 C 100 1782 182 1796 238 1858 C 264 1888 274 1908 280 1920 L0 1920 Z" fill="#04161F" opacity="0.9"/>
+  <path d="M1080 1850 C 986 1808 912 1820 860 1872 C 836 1896 824 1910 818 1920 L1080 1920 Z" fill="#04161F" opacity="0.9"/>
+  <rect y="1680" width="1080" height="240" fill="url(#edgeFade)"/>
+  <rect width="1080" height="1920" fill="#071F2B" opacity="0.08" filter="url(#grain)"/>
+</svg>

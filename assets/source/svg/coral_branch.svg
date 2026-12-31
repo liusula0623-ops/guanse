@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="780" viewBox="0 0 600 780">
+  <defs>
+    <g id="branch-thick">
+      <path d="M300 782 C294 690 310 620 296 556"/>
+    </g>
+    <g id="branch-main">
+      <path d="M296 580 C262 549 231 516 206 478 C188 449 180 410 158 374"/>
+      <path d="M295 560 C278 498 263 457 250 412 C241 378 241 343 251 303"/>
+      <path d="M302 566 C316 510 330 468 342 426 C355 382 361 343 363 300"/>
+      <path d="M305 588 C342 551 385 528 407 487 C427 450 447 410 474 381"/>
+    </g>
+    <g id="branch-mid">
+      <path d="M206 478 C178 490 146 489 112 469"/>
+      <path d="M158 374 C143 335 137 302 140 266"/>
+      <path d="M250 412 C230 383 214 346 203 306"/>
+      <path d="M342 426 C327 391 317 357 315 316"/>
+      <path d="M407 487 C431 501 463 496 492 478"/>
+      <path d="M474 381 C480 348 495 326 516 310"/>
+      <path d="M251 303 C244 276 244 247 250 220"/>
+      <path d="M363 300 C372 269 382 244 393 220"/>
+    </g>
+    <g id="branch-tips">
+      <path d="M112 469 C92 456 78 442 66 424"/>
+      <path d="M140 266 C124 247 112 230 96 217"/>
+      <path d="M203 306 C192 284 188 260 192 240"/>
+      <path d="M315 316 C309 294 306 272 309 250"/>
+      <path d="M492 478 C509 487 527 489 544 485"/>
+      <path d="M516 310 C530 302 545 295 558 284"/>
+      <path d="M250 220 C246 196 248 178 258 158"/>
+      <path d="M393 220 C402 198 407 175 402 152"/>
+      <path d="M516 310 C540 310 552 305 566 294"/>
+      <path d="M206 478 C190 467 174 460 156 457"/>
+    </g>
+    <g id="branch-thin" fill="none" stroke-linecap="round">
+      <path d="M140 266 C132 257 122 250 111 247"/>
+      <path d="M251 303 C262 287 268 270 271 252"/>
+      <path d="M342 426 C355 414 370 407 386 404"/>
+      <path d="M407 487 C423 478 438 463 449 446"/>
+      <path d="M296 594 C280 575 265 557 250 542"/>
+    </g>
+    <filter id="innerShade" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- soft grounding shadow behind branches -->
+  <g fill="none" stroke="#03141C" stroke-linecap="round" stroke-linejoin="round" opacity="0.22" transform="translate(12 18)" filter="url(#innerShade)">
+    <use href="#branch-thick" stroke-width="78"/>
+    <use href="#branch-main" stroke-width="52"/>
+    <use href="#branch-mid" stroke-width="36"/>
+    <use href="#branch-tips" stroke-width="25"/>
+  </g>
+
+  <!-- ink underlayer -->
+  <g fill="none" stroke="#713137" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#branch-thick" stroke-width="66"/>
+    <use href="#branch-main" stroke-width="44"/>
+    <use href="#branch-mid" stroke-width="31"/>
+    <use href="#branch-tips" stroke-width="21"/>
+    <use href="#branch-thin" stroke-width="13"/>
+  </g>
+
+  <!-- coral body -->
+  <g fill="none" stroke="#D46550" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#branch-thick" stroke-width="53"/>
+    <use href="#branch-main" stroke-width="32"/>
+    <use href="#branch-mid" stroke-width="22"/>
+    <use href="#branch-tips" stroke-width="14"/>
+    <use href="#branch-thin" stroke-width="7"/>
+  </g>
+
+  <!-- warm upper-left highlights -->
+  <g fill="none" stroke="#E9916B" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" transform="translate(-4 -6)">
+    <use href="#branch-thick" stroke-width="22"/>
+    <use href="#branch-main" stroke-width="12"/>
+    <use href="#branch-mid" stroke-width="8"/>
+    <use href="#branch-tips" stroke-width="5"/>
+    <use href="#branch-thin" stroke-width="3"/>
+  </g>
+
+  <!-- shadow seams -->
+  <g fill="none" stroke="#AD4A43" stroke-linecap="round" stroke-linejoin="round" opacity="0.36" transform="translate(5 7)">
+    <use href="#branch-thick" stroke-width="8"/>
+    <use href="#branch-main" stroke-width="6"/>
+    <use href="#branch-mid" stroke-width="4"/>
+    <use href="#branch-tips" stroke-width="3"/>
+  </g>
+
+  <!-- rounded growing tips -->
+  <g>
+    <circle cx="66" cy="424" r="18" fill="#D46550"/>
+    <circle cx="64" cy="421" r="10" fill="#E9916B"/>
+    <circle cx="60" cy="417" r="3.5" fill="#F4D5B4"/>
+
+    <circle cx="96" cy="217" r="14" fill="#D46550"/>
+    <circle cx="93" cy="213" r="7" fill="#E9916B"/>
+    <circle cx="90" cy="210" r="2.6" fill="#F4D5B4"/>
+
+    <circle cx="192" cy="240" r="16" fill="#D46550"/>
+    <circle cx="189" cy="236" r="9" fill="#E9916B"/>
+    <circle cx="186" cy="232" r="3.1" fill="#F4D5B4"/>
+
+    <circle cx="309" cy="250" r="15" fill="#D46550"/>
+    <circle cx="306" cy="246" r="8" fill="#E9916B"/>
+    <circle cx="303" cy="242" r="2.8" fill="#F4D5B4"/>
+
+    <circle cx="258" cy="158" r="17" fill="#D46550"/>
+    <circle cx="255" cy="154" r="9.5" fill="#E9916B"/>
+    <circle cx="252" cy="150" r="3.2" fill="#F4D5B4"/>
+
+    <circle cx="402" cy="152" r="18" fill="#D46550"/>
+    <circle cx="399" cy="148" r="10" fill="#E9916B"/>
+    <circle cx="396" cy="144" r="3.4" fill="#F4D5B4"/>
+
+    <circle cx="558" cy="284" r="14" fill="#D46550"/>
+    <circle cx="555" cy="281" r="7.5" fill="#E9916B"/>
+    <circle cx="552" cy="277" r="2.6" fill="#F4D5B4"/>
+
+    <circle cx="566" cy="294" r="11" fill="#D46550"/>
+    <circle cx="563" cy="291" r="6" fill="#E9916B"/>
+
+    <circle cx="544" cy="485" r="14" fill="#D46550"/>
+    <circle cx="541" cy="482" r="7" fill="#E9916B"/>
+    <circle cx="538" cy="479" r="2.4" fill="#F4D5B4"/>
+
+    <circle cx="156" cy="457" r="11" fill="#D46550"/>
+    <circle cx="153" cy="454" r="5.6" fill="#E9916B"/>
+  </g>
+
+  <!-- cream flecks, pores and a few hand-drawn scratches -->
+  <g fill="#F4D7B8">
+    <circle cx="259" cy="512" r="4" opacity="0.9"/>
+    <circle cx="300" cy="485" r="3" opacity="0.8"/>
+    <circle cx="323" cy="544" r="4.2" opacity="0.8"/>
+    <circle cx="349" cy="461" r="3" opacity="0.8"/>
+    <circle cx="272" cy="382" r="3.2" opacity="0.8"/>
+    <circle cx="338" cy="355" r="2.8" opacity="0.8"/>
+    <circle cx="434" cy="459" r="3" opacity="0.75"/>
+    <circle cx="198" cy="441" r="2.8" opacity="0.8"/>
+    <circle cx="172" cy="431" r="2.3" opacity="0.7"/>
+    <circle cx="306" cy="623" r="3.8" opacity="0.8"/>
+    <circle cx="286" cy="648" r="2.5" opacity="0.7"/>
+  </g>
+  <g fill="#9B403D" opacity="0.35">
+    <circle cx="315" cy="602" r="5"/>
+    <circle cx="288" cy="560" r="4"/>
+    <circle cx="321" cy="515" r="4.2"/>
+    <circle cx="286" cy="463" r="3.8"/>
+    <circle cx="356" cy="491" r="3.4"/>
+    <circle cx="226" cy="514" r="3.2"/>
+    <circle cx="178" cy="412" r="3"/>
+    <circle cx="444" cy="453" r="3.1"/>
+    <circle cx="267" cy="333" r="3"/>
+    <circle cx="365" cy="327" r="2.7"/>
+  </g>
+  <g fill="none" stroke="#F2B28F" stroke-linecap="round" opacity="0.45">
+    <path d="M288 700 C286 680 291 665 296 648" stroke-width="3"/>
+    <path d="M300 586 C274 554 250 524 226 492" stroke-width="2.6"/>
+    <path d="M314 571 C322 532 333 494 342 455" stroke-width="2.4"/>
+    <path d="M322 583 C350 556 379 538 399 509" stroke-width="2.4"/>
+    <path d="M250 391 C237 359 236 333 243 310" stroke-width="2.4"/>
+    <path d="M367 379 C372 351 372 322 367 299" stroke-width="2.2"/>
+  </g>
+
+  <!-- root cap -->
+  <path d="M239 780 C243 745 266 732 299 733 C332 733 353 750 355 780 Z" fill="#713137"/>
+  <path d="M252 780 C255 755 271 745 299 746 C322 746 337 757 341 780 Z" fill="#D46550"/>
+  <path d="M267 780 C271 765 281 759 297 759 C310 759 321 766 325 780 Z" fill="#E9916B" opacity="0.8"/>
+</svg>

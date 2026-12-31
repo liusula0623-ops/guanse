@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="330" viewBox="0 0 520 330">
+  <defs>
+    <clipPath id="rockLeftClip">
+      <path d="M18 330 C42 268 88 238 128 224 C144 174 184 144 230 142 C278 140 314 176 342 212 C392 220 458 264 502 330 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- back mass -->
+  <path d="M18 330 C42 268 88 238 128 224 C144 174 184 144 230 142 C278 140 314 176 342 212 C392 220 458 264 502 330 Z" fill="#082631"/>
+  <!-- lit planes -->
+  <path d="M64 330 C96 286 140 260 186 244 C206 204 252 184 286 194 C318 204 344 236 360 270 C386 284 408 306 414 330 Z" fill="#123F49"/>
+  <path d="M160 330 C176 286 206 264 246 256 C268 238 302 238 322 258 C344 278 356 302 360 330 Z" fill="#1B5057"/>
+  <path d="M320 330 C342 286 380 262 414 258 C444 256 468 280 484 330 Z" fill="#0B303B"/>
+
+  <!-- mossy patches -->
+  <g>
+    <path d="M136 234 C158 204 198 182 236 178 C250 190 252 210 238 224 C208 226 172 238 146 258 Z" fill="#3A7265" opacity="0.85"/>
+    <path d="M252 190 C274 174 306 180 324 202 C304 214 278 212 252 203 Z" fill="#5A8E78" opacity="0.68"/>
+    <path d="M370 276 C392 254 432 254 460 276 C438 284 404 288 380 288 Z" fill="#356A5F" opacity="0.7"/>
+  </g>
+
+  <!-- cut edges and cream highlights -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M76 282 C104 252 142 234 172 226" stroke="#D9C5A6" stroke-width="5" opacity="0.26"/>
+    <path d="M186 194 C208 172 240 162 268 164" stroke="#C9B695" stroke-width="5" opacity="0.22"/>
+    <path d="M292 200 C316 206 336 220 350 240" stroke="#A8C1B3" stroke-width="4" opacity="0.18"/>
+    <path d="M382 280 C410 268 438 270 450 278" stroke="#D4C3A6" stroke-width="4" opacity="0.16"/>
+  </g>
+
+  <!-- cracks and dark pores -->
+  <g fill="none" stroke="#041923" stroke-linecap="round" opacity="0.5">
+    <path d="M132 274 C150 288 156 304 158 326" stroke-width="5"/>
+    <path d="M258 246 C268 264 272 282 270 304" stroke-width="4"/>
+    <path d="M406 292 C424 298 440 310 450 322" stroke-width="5"/>
+    <path d="M210 228 C222 236 232 248 238 262" stroke-width="3.5"/>
+  </g>
+  <g fill="#061C26" opacity="0.55">
+    <circle cx="194" cy="268" r="7"/>
+    <circle cx="208" cy="284" r="3.5"/>
+    <circle cx="318" cy="304" r="5"/>
+    <circle cx="432" cy="308" r="6"/>
+    <circle cx="376" cy="300" r="3"/>
+    <circle cx="92" cy="312" r="4.5"/>
+  </g>
+
+  <!-- barnacle flecks -->
+  <g fill="#F0D8B8" opacity="0.62">
+    <circle cx="242" cy="310" r="5"/>
+    <circle cx="254" cy="316" r="3"/>
+    <circle cx="346" cy="302" r="4"/>
+    <circle cx="146" cy="300" r="3"/>
+    <circle cx="396" cy="296" r="3.5"/>
+  </g>
+
+  <!-- foreground base shade -->
+  <path d="M0 330 C70 314 150 312 240 316 C350 320 442 312 520 300 L520 330 Z" fill="#041822" opacity="0.55"/>
+</svg>

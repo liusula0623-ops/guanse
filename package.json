@@ -1,13 +1,14 @@
 {
-  "name": "guanse-live-perception",
-  "version": "1.0.0",
+  "name": "light-aquarium",
+  "version": "2.0.0",
   "private": true,
-  "description": "打开即调用摄像头的移动端实时亮度与七色主色感知页面",
+  "type": "module",
+  "description": "LIGHT AQUARIUM 光感水下花园：用真实摄像头的光线与色彩倾向培育 2D 水下生态",
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "start": "node serve.mjs",
-    "test": "node --test tests/perception.test.cjs"
+    "test": "node --test tests/perception.test.js tests/ecosystem.test.js"
   }
 }

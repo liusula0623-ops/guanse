@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="720" viewBox="0 0 560 720">
+  <defs>
+    <g id="fan-thick">
+      <path d="M280 712 C278 668 286 628 280 590"/>
+    </g>
+    <g id="fan-main">
+      <path d="M280 606 C242 558 152 524 92 462 C66 434 50 399 40 362"/>
+      <path d="M279 602 C236 508 184 424 136 330"/>
+      <path d="M280 596 C252 478 224 350 198 230"/>
+      <path d="M282 594 C286 460 290 326 286 184"/>
+      <path d="M284 596 C310 478 338 352 378 234"/>
+      <path d="M287 602 C340 506 396 416 452 332"/>
+      <path d="M290 606 C342 544 426 488 496 436 C524 416 548 390 558 356"/>
+    </g>
+    <g id="fan-mid">
+      <path d="M264 548 C226 502 190 448 164 388"/>
+      <path d="M256 526 C210 452 188 378 180 296"/>
+      <path d="M266 524 C258 440 250 356 246 268"/>
+      <path d="M292 532 C300 448 304 360 312 272"/>
+      <path d="M318 518 C344 450 374 390 410 334"/>
+      <path d="M348 535 C392 502 438 462 474 414"/>
+      <path d="M262 568 C202 549 148 514 110 470"/>
+      <path d="M304 572 C368 548 420 512 462 466"/>
+      <path d="M275 588 C228 556 188 532 150 516"/>
+      <path d="M286 588 C326 554 364 528 402 506"/>
+    </g>
+    <g id="fan-tips">
+      <path d="M92 462 C70 440 58 420 48 396"/>
+      <path d="M40 362 C34 336 36 310 42 288"/>
+      <path d="M136 330 C126 300 122 270 126 242"/>
+      <path d="M198 230 C194 202 198 178 208 154"/>
+      <path d="M286 184 C288 164 286 146 280 128"/>
+      <path d="M378 234 C388 208 394 184 390 162"/>
+      <path d="M452 332 C462 304 466 280 464 256"/>
+      <path d="M558 356 C560 334 556 314 548 296"/>
+      <path d="M496 436 C520 444 542 446 560 440"/>
+      <path d="M164 388 C154 364 150 340 152 316"/>
+      <path d="M246 268 C244 246 248 226 258 208"/>
+      <path d="M312 272 C318 250 322 230 320 210"/>
+      <path d="M410 334 C424 316 434 296 438 276"/>
+      <path d="M180 296 C174 272 176 250 184 230"/>
+    </g>
+    <g id="fan-veins" fill="none" stroke-linecap="round">
+      <path d="M108 470 C126 488 142 500 158 512"/>
+      <path d="M150 516 C170 488 180 458 186 430"/>
+      <path d="M246 268 C266 288 278 314 286 346"/>
+      <path d="M312 272 C296 296 284 324 280 358"/>
+      <path d="M390 162 C398 186 398 208 390 232"/>
+      <path d="M438 276 C456 294 470 318 476 344"/>
+      <path d="M474 414 C492 388 500 362 502 340"/>
+      <path d="M320 210 C304 186 300 164 302 142"/>
+    </g>
+    <filter id="fanSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+  </defs>
+
+  <!-- gossamer fan body -->
+  <path d="M280 610 C218 526 102 438 38 344 C70 242 160 160 277 138 C394 158 486 240 518 340 C454 436 340 526 280 610 Z" fill="#CE765F" opacity="0.18"/>
+  <path d="M280 602 C242 536 154 456 102 376 C130 288 196 212 280 194 C364 212 430 288 456 376 C404 456 316 536 280 602 Z" fill="#E5B16A" opacity="0.12"/>
+
+  <!-- grounding shadow -->
+  <g fill="none" stroke="#03151E" stroke-linecap="round" stroke-linejoin="round" opacity="0.2" transform="translate(10 16)" filter="url(#fanSoft)">
+    <use href="#fan-thick" stroke-width="48"/>
+    <use href="#fan-main" stroke-width="26"/>
+    <use href="#fan-mid" stroke-width="18"/>
+    <use href="#fan-tips" stroke-width="12"/>
+  </g>
+
+  <!-- ink underlayer -->
+  <g fill="none" stroke="#753C2E" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#fan-thick" stroke-width="42"/>
+    <use href="#fan-main" stroke-width="23"/>
+    <use href="#fan-mid" stroke-width="15"/>
+    <use href="#fan-tips" stroke-width="10"/>
+    <use href="#fan-veins" stroke-width="9"/>
+  </g>
+
+  <!-- fan body -->
+  <g fill="none" stroke="#D3A052" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#fan-thick" stroke-width="31"/>
+    <use href="#fan-main" stroke-width="15"/>
+    <use href="#fan-mid" stroke-width="9"/>
+    <use href="#fan-tips" stroke-width="5.5"/>
+    <use href="#fan-veins" stroke-width="4"/>
+  </g>
+
+  <!-- warm highlights -->
+  <g fill="none" stroke="#F0C37A" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" transform="translate(-3 -4)">
+    <use href="#fan-thick" stroke-width="11"/>
+    <use href="#fan-main" stroke-width="5"/>
+    <use href="#fan-mid" stroke-width="3.2"/>
+    <use href="#fan-tips" stroke-width="2"/>
+    <use href="#fan-veins" stroke-width="1.5"/>
+  </g>
+
+  <!-- pink-coral accents at a few fork points -->
+  <g fill="#D56550">
+    <circle cx="264" cy="548" r="12"/>
+    <circle cx="318" cy="518" r="11"/>
+    <circle cx="262" cy="568" r="10"/>
+    <circle cx="348" cy="535" r="10"/>
+    <circle cx="280" cy="606" r="14"/>
+    <circle cx="392" cy="414" r="8.5"/>
+    <circle cx="228" cy="466" r="8.5"/>
+  </g>
+  <g fill="#EFA17B" opacity="0.8">
+    <circle cx="262" cy="546" r="6"/>
+    <circle cx="316" cy="516" r="5.5"/>
+    <circle cx="260" cy="566" r="5"/>
+    <circle cx="346" cy="533" r="5"/>
+    <circle cx="278" cy="603" r="7"/>
+  </g>
+
+  <!-- growing tips -->
+  <g>
+    <circle cx="42" cy="288" r="14" fill="#D3A052"/>
+    <circle cx="43" cy="285" r="7.5" fill="#F0C37A"/>
+    <circle cx="45" cy="281" r="2.6" fill="#F5E2C6"/>
+
+    <circle cx="48" cy="396" r="12" fill="#D3A052"/>
+    <circle cx="49" cy="393" r="6.5" fill="#F0C37A"/>
+
+    <circle cx="126" cy="242" r="14" fill="#D3A052"/>
+    <circle cx="127" cy="239" r="7.5" fill="#F0C37A"/>
+    <circle cx="129" cy="235" r="2.6" fill="#F5E2C6"/>
+
+    <circle cx="208" cy="154" r="15" fill="#D3A052"/>
+    <circle cx="209" cy="151" r="8" fill="#F0C37A"/>
+    <circle cx="211" cy="147" r="2.8" fill="#F5E2C6"/>
+
+    <circle cx="280" cy="128" r="16" fill="#D3A052"/>
+    <circle cx="281" cy="125" r="8.5" fill="#F0C37A"/>
+    <circle cx="283" cy="121" r="3" fill="#F5E2C6"/>
+
+    <circle cx="390" cy="162" r="15" fill="#D3A052"/>
+    <circle cx="391" cy="159" r="8" fill="#F0C37A"/>
+    <circle cx="393" cy="155" r="2.8" fill="#F5E2C6"/>
+
+    <circle cx="464" cy="256" r="14" fill="#D3A052"/>
+    <circle cx="465" cy="253" r="7.5" fill="#F0C37A"/>
+    <circle cx="467" cy="249" r="2.6" fill="#F5E2C6"/>
+
+    <circle cx="548" cy="296" r="12" fill="#D3A052"/>
+    <circle cx="549" cy="293" r="6.5" fill="#F0C37A"/>
+
+    <circle cx="560" cy="440" r="11" fill="#D3A052"/>
+    <circle cx="559" cy="437" r="6" fill="#F0C37A"/>
+
+    <circle cx="152" cy="316" r="11" fill="#D3A052"/>
+    <circle cx="153" cy="313" r="6" fill="#F0C37A"/>
+
+    <circle cx="258" cy="208" r="10" fill="#D3A052"/>
+    <circle cx="259" cy="205" r="5.5" fill="#F0C37A"/>
+
+    <circle cx="320" cy="210" r="10" fill="#D3A052"/>
+    <circle cx="321" cy="207" r="5.5" fill="#F0C37A"/>
+
+    <circle cx="438" cy="276" r="10" fill="#D3A052"/>
+    <circle cx="439" cy="273" r="5.5" fill="#F0C37A"/>
+
+    <circle cx="184" cy="230" r="10" fill="#D3A052"/>
+    <circle cx="185" cy="227" r="5.5" fill="#F0C37A"/>
+  </g>
+
+  <!-- little nodes and speckles -->
+  <g fill="#F5E2C6">
+    <circle cx="230" cy="558" r="3.4" opacity="0.85"/>
+    <circle cx="300" cy="555" r="3" opacity="0.8"/>
+    <circle cx="186" cy="500" r="3.2" opacity="0.75"/>
+    <circle cx="342" cy="476" r="2.8" opacity="0.8"/>
+    <circle cx="118" cy="488" r="2.8" opacity="0.7"/>
+    <circle cx="392" cy="378" r="3" opacity="0.75"/>
+    <circle cx="218" cy="360" r="2.8" opacity="0.7"/>
+    <circle cx="330" cy="350" r="2.6" opacity="0.7"/>
+    <circle cx="476" cy="360" r="2.5" opacity="0.7"/>
+    <circle cx="250" cy="268" r="2.8" opacity="0.75"/>
+    <circle cx="360" cy="268" r="2.5" opacity="0.7"/>
+    <circle cx="296" cy="142" r="2.4" opacity="0.7"/>
+  </g>
+  <g fill="#8E5136" opacity="0.32">
+    <circle cx="272" cy="628" r="4"/>
+    <circle cx="300" cy="642" r="3.4"/>
+    <circle cx="236" cy="520" r="3.2"/>
+    <circle cx="342" cy="512" r="3"/>
+    <circle cx="212" cy="438" r="2.7"/>
+    <circle cx="370" cy="428" r="2.9"/>
+  </g>
+
+  <!-- root -->
+  <path d="M231 716 C238 684 258 670 281 670 C306 670 325 686 331 716 Z" fill="#753C2E"/>
+  <path d="M244 716 C249 693 262 683 281 683 C299 683 313 694 319 716 Z" fill="#D3A052"/>
+  <path d="M258 716 C262 701 271 695 282 695 C294 695 302 702 306 716 Z" fill="#F0C37A" opacity="0.8"/>
+</svg>

@@ -106,7 +106,7 @@ if (keyPath && certPath) {
 
 server.listen(port, host, () => {
   const shownHost = host === '0.0.0.0' || host === '::' ? 'localhost' : host;
-  console.log(`观色已启动：${protocol}://${shownHost}:${port}`);
+  console.log(`LIGHT AQUARIUM 已启动：${protocol}://${shownHost}:${port}`);
 
   if (protocol === 'http') {
     console.log('localhost 可直接调用摄像头；手机或其他设备需要 HTTPS。');

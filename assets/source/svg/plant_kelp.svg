@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="1180" viewBox="0 0 360 1180">
+  <defs>
+    <path id="leafA" d="M0 0 C22 -20 58 -25 92 -4 C64 19 22 20 0 0 Z"/>
+    <path id="leafB" d="M0 0 C18 -28 62 -32 98 -2 C62 26 20 21 0 0 Z"/>
+    <path id="leafC" d="M0 0 C20 -11 60 -22 100 -8 C58 13 24 12 0 0 Z"/>
+    <path id="veinA" d="M10 0 C32 -8 60 -8 84 -2" fill="none" stroke-linecap="round"/>
+  </defs>
+
+  <!-- far-left stem -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M138 1180 C96 1060 140 945 94 835 C66 760 86 660 51 580" stroke="#173F42" stroke-width="24"/>
+    <path d="M138 1180 C96 1060 140 945 94 835 C66 760 86 660 51 580" stroke="#2D675C" stroke-width="16"/>
+    <path d="M134 1178 C94 1058 136 944 91 835 C64 760 84 662 50 584" stroke="#4C8B76" stroke-width="4" opacity="0.6"/>
+  </g>
+  <g opacity="0.95">
+    <use href="#leafA" fill="#2D6259" transform="translate(121 1070) rotate(196) scale(0.82)"/>
+    <use href="#leafB" fill="#366F62" transform="translate(116 978) rotate(-29) scale(0.75)"/>
+    <use href="#leafA" fill="#2A5C55" transform="translate(103 895) rotate(222) scale(0.72)"/>
+    <use href="#leafC" fill="#3B7667" transform="translate(92 820) rotate(-40) scale(0.68)"/>
+    <use href="#leafB" fill="#2E6258" transform="translate(79 736) rotate(204) scale(0.66)"/>
+    <use href="#leafA" fill="#3F7C6A" transform="translate(68 660) rotate(-32) scale(0.6)"/>
+    <use href="#leafC" fill="#2A5C55" transform="translate(55 602) rotate(226) scale(0.54)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.2" transform="translate(121 1070) rotate(196) scale(0.82)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.2" transform="translate(116 978) rotate(-29) scale(0.75)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.18" transform="translate(103 895) rotate(222) scale(0.72)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.18" transform="translate(92 820) rotate(-40) scale(0.68)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.18" transform="translate(79 736) rotate(204) scale(0.66)"/>
+  </g>
+
+  <!-- far-right stem -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M228 1180 C270 1070 224 958 270 845 C298 770 274 668 305 590" stroke="#173F42" stroke-width="24"/>
+    <path d="M228 1180 C270 1070 224 958 270 845 C298 770 274 668 305 590" stroke="#2E695D" stroke-width="16"/>
+    <path d="M231 1179 C272 1070 227 958 272 845 C300 770 277 668 307 594" stroke="#4D8C77" stroke-width="4" opacity="0.55"/>
+  </g>
+  <g opacity="0.95">
+    <use href="#leafB" fill="#30665A" transform="translate(237 1120) rotate(194) scale(0.78)"/>
+    <use href="#leafA" fill="#3B7667" transform="translate(252 1040) rotate(-25) scale(0.8)"/>
+    <use href="#leafC" fill="#2D5F56" transform="translate(248 962) rotate(216) scale(0.72)"/>
+    <use href="#leafB" fill="#3F7C6A" transform="translate(267 882) rotate(-42) scale(0.7)"/>
+    <use href="#leafA" fill="#2D6259" transform="translate(284 810) rotate(200) scale(0.66)"/>
+    <use href="#leafC" fill="#4A8874" transform="translate(287 730) rotate(-25) scale(0.65)"/>
+    <use href="#leafB" fill="#2A5C55" transform="translate(296 660) rotate(221) scale(0.55)"/>
+    <use href="#leafA" fill="#3C7767" transform="translate(302 600) rotate(-40) scale(0.55)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.18" transform="translate(237 1120) rotate(194) scale(0.78)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.2" transform="translate(252 1040) rotate(-25) scale(0.8)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.18" transform="translate(248 962) rotate(216) scale(0.72)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.18" transform="translate(267 882) rotate(-42) scale(0.7)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.16" transform="translate(284 810) rotate(200) scale(0.66)"/>
+  </g>
+
+  <!-- short front stem -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M170 1180 C180 1080 152 990 160 910" stroke="#193F41" stroke-width="20"/>
+    <path d="M170 1180 C180 1080 152 990 160 910" stroke="#367160" stroke-width="12"/>
+    <path d="M172 1178 C182 1080 155 990 162 912" stroke="#5C987F" stroke-width="3" opacity="0.6"/>
+  </g>
+  <g>
+    <use href="#leafC" fill="#4A8772" transform="translate(168 1118) rotate(204) scale(0.72)"/>
+    <use href="#leafA" fill="#6CA086" transform="translate(173 1040) rotate(-30) scale(0.68)"/>
+    <use href="#leafB" fill="#3C7767" transform="translate(159 962) rotate(220) scale(0.56)"/>
+    <use href="#leafC" fill="#C2A05D" transform="translate(160 912) rotate(-48) scale(0.5)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.24" transform="translate(168 1118) rotate(204) scale(0.72)"/>
+    <use href="#veinA" stroke="#DCE7CE" stroke-width="2" opacity="0.24" transform="translate(173 1040) rotate(-30) scale(0.68)"/>
+  </g>
+
+  <!-- central main stem -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M182 1180 C150 1040 202 885 168 725 C142 600 198 480 168 350 C144 250 192 170 176 70" stroke="#153D3E" stroke-width="28"/>
+    <path d="M182 1180 C150 1040 202 885 168 725 C142 600 198 480 168 350 C144 250 192 170 176 70" stroke="#2E6B5E" stroke-width="19"/>
+    <path d="M178 1178 C148 1040 198 885 165 725 C140 600 195 480 166 350 C142 250 188 170 173 75" stroke="#4B8C76" stroke-width="5" opacity="0.65"/>
+  </g>
+
+  <!-- main leaves, alternating sides -->
+  <g>
+    <use href="#leafA" fill="#3D7A68" transform="translate(177 1118) rotate(204) scale(1.0)"/>
+    <use href="#leafB" fill="#4D8B74" transform="translate(166 1038) rotate(-35) scale(1.02)"/>
+    <use href="#leafC" fill="#2D6258" transform="translate(181 956) rotate(225) scale(0.88)"/>
+    <use href="#leafA" fill="#5D987F" transform="translate(192 878) rotate(-50) scale(0.95)"/>
+    <use href="#leafB" fill="#397564" transform="translate(180 800) rotate(200) scale(0.92)"/>
+    <use href="#leafC" fill="#5A957D" transform="translate(168 726) rotate(-30) scale(1.0)"/>
+    <use href="#leafA" fill="#336D5F" transform="translate(157 652) rotate(235) scale(0.84)"/>
+    <use href="#leafB" fill="#4F8D76" transform="translate(150 580) rotate(-55) scale(0.9)"/>
+    <use href="#leafC" fill="#2E6258" transform="translate(160 505) rotate(205) scale(0.86)"/>
+    <use href="#leafA" fill="#6CA187" transform="translate(185 444) rotate(-25) scale(0.93)"/>
+    <use href="#leafB" fill="#397564" transform="translate(183 380) rotate(219) scale(0.8)"/>
+    <use href="#leafC" fill="#548F79" transform="translate(165 321) rotate(-50) scale(0.8)"/>
+    <use href="#leafA" fill="#2F665A" transform="translate(153 260) rotate(200) scale(0.7)"/>
+    <use href="#leafB" fill="#5E9980" transform="translate(162 201) rotate(-35) scale(0.74)"/>
+    <use href="#leafC" fill="#3D7A68" transform="translate(183 145) rotate(225) scale(0.65)"/>
+    <use href="#leafA" fill="#C2A05D" transform="translate(178 84) rotate(-76) scale(0.66)"/>
+    <use href="#leafB" fill="#79A88E" transform="translate(180 1040) rotate(-20) scale(0.54)"/>
+    <use href="#leafC" fill="#2F665A" transform="translate(146 588) rotate(198) scale(0.58)"/>
+  </g>
+
+  <!-- veins -->
+  <g opacity="0.26">
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.4" transform="translate(177 1118) rotate(204) scale(1.0)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.4" transform="translate(166 1038) rotate(-35) scale(1.02)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.2" transform="translate(181 956) rotate(225) scale(0.88)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.4" transform="translate(192 878) rotate(-50) scale(0.95)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.3" transform="translate(180 800) rotate(200) scale(0.92)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.4" transform="translate(168 726) rotate(-30) scale(1.0)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.2" transform="translate(157 652) rotate(235) scale(0.84)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.3" transform="translate(150 580) rotate(-55) scale(0.9)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.2" transform="translate(160 505) rotate(205) scale(0.86)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.3" transform="translate(185 444) rotate(-25) scale(0.93)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.2" transform="translate(183 380) rotate(219) scale(0.8)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2.1" transform="translate(165 321) rotate(-50) scale(0.8)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2" transform="translate(153 260) rotate(200) scale(0.7)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="2" transform="translate(162 201) rotate(-35) scale(0.74)"/>
+    <use href="#veinA" stroke="#DDE8D0" stroke-width="1.8" transform="translate(183 145) rotate(225) scale(0.65)"/>
+  </g>
+
+  <!-- base bundle -->
+  <path d="M147 1180 C151 1155 164 1147 180 1147 C199 1147 213 1158 216 1180 Z" fill="#153F40"/>
+  <path d="M157 1180 C163 1165 170 1159 181 1159 C191 1159 200 1165 205 1180 Z" fill="#2F6B5D"/>
+</svg>

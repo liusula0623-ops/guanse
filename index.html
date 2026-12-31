@@ -2,172 +2,200 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#0B0A0E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#061c26" />
     <meta name="color-scheme" content="dark" />
     <meta
       name="description"
-      content="打开网页即可调用摄像头，实时识别画面亮度与七种主要颜色，并用文字持续反馈。"
+      content="LIGHT AQUARIUM 光感水下花园：用手机摄像头感知现实环境的亮度与色彩倾向，培育会随时间变化的珊瑚、水草和鱼群。"
     />
-    <title>观色 · 实时画面感知</title>
+    <title>LIGHT AQUARIUM · 光感水下花园</title>
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230B0A0E'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23FFD84D' stroke-width='7'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23FF5C63' stroke-width='7' stroke-dasharray='38 100'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%235C8DFF' stroke-width='7' stroke-dasharray='30 110' stroke-dashoffset='-44'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23061c26'/%3E%3Cpath d='M8 42c10-9 18-9 27 0s17 8 22 1' fill='none' stroke='%2375beb1' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='25' r='8' fill='%23ef8a6c'/%3E%3Ccircle cx='44' cy='23' r='3' fill='%23f3e8d4'/%3E%3C/svg%3E"
     />
+    <link rel="preload" as="image" href="assets/background/reef_bg.webp" type="image/webp" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="app" id="app" data-camera="loading">
-      <div class="camera-bg" aria-hidden="true">
-        <video
-          class="camera"
-          id="camera"
-          autoplay
-          muted
-          playsinline
-          disablepictureinpicture
-        ></video>
-        <div class="camera-scrim"></div>
-      </div>
+    <main class="stage" id="stage">
+      <canvas
+        class="scene"
+        id="scene"
+        role="img"
+        aria-label="光感水下花园：珊瑚、水草、鱼群和海水随现实光线变化"
+      ></canvas>
+      <div class="scene-shade scene-shade--top" aria-hidden="true"></div>
+      <div class="paper-grain" aria-hidden="true"></div>
 
       <header class="topbar">
-        <h1 class="brand" aria-label="观色">
-          <svg
-            class="brand-mark"
-            viewBox="0 0 24 24"
-            width="22"
-            height="22"
-            aria-hidden="true"
-            fill="none"
-          >
-            <circle
-              cx="12"
-              cy="12"
-              r="8.2"
-              stroke="currentColor"
-              stroke-width="1.6"
-            />
-            <circle cx="12" cy="12" r="3.2" fill="currentColor" />
-            <path
-              d="M12 3.8v2.1M20.2 12h-2.1M12 20.2v-2.1M3.8 12h2.1"
-              stroke="currentColor"
-              stroke-width="1.4"
-              stroke-linecap="round"
-            />
-          </svg>
-          <span>观色</span>
-        </h1>
+        <div class="brand" aria-label="LIGHT AQUARIUM 光感水下花园">
+          <h1 class="brand-title">LIGHT AQUARIUM</h1>
+          <p class="brand-subtitle">光感水下花园</p>
+        </div>
 
-        <div class="live-pill" id="livePill" data-state="loading">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span class="live-label" id="liveLabel">正在连接</span>
+        <div class="sense" id="sense">
+          <div class="sense-controls">
+            <button
+              class="round-button is-off"
+              id="previewToggle"
+              type="button"
+              aria-label="摄像头预览"
+              title="显示或隐藏摄像头预览"
+            >
+              <svg class="icon icon-camera" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.2 8.4h2.9L8.6 6h6.8l1.5 2.4h2.9a1.6 1.6 0 0 1 1.6 1.6v8.4a1.6 1.6 0 0 1-1.6 1.6H4.2a1.6 1.6 0 0 1-1.6-1.6V10a1.6 1.6 0 0 1 1.6-1.6Z" />
+                <circle cx="12" cy="14" r="3.3" />
+              </svg>
+              <svg class="icon icon-camera-off" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.2 8.4h2.9L8.6 6h6.8l1.5 2.4h2.9a1.6 1.6 0 0 1 1.6 1.6v8.4a1.6 1.6 0 0 1-1.6 1.6H4.2a1.6 1.6 0 0 1-1.6-1.6V10a1.6 1.6 0 0 1 1.6-1.6Z" />
+                <circle cx="12" cy="14" r="3.3" />
+                <path d="M4 3.8 20.2 20.2" />
+              </svg>
+            </button>
+
+            <button
+              class="round-button"
+              id="simToggle"
+              type="button"
+              aria-label="进入模拟光"
+              aria-pressed="false"
+              title="模拟光"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.3 5.3 6.9 6.9M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" />
+              </svg>
+            </button>
+
+            <div class="env-chip" id="envChip" title="当前环境">
+              <span class="env-mode" id="envMode">连接镜头</span>
+              <span class="env-values">
+                <span class="env-light"><span class="env-key">亮度</span><b id="envBrightness">--</b></span>
+                <span class="env-color"
+                  ><i class="env-swatch" id="envSwatch"></i><b id="envColor">--</b></span
+                >
+              </span>
+            </div>
+          </div>
+
+          <button
+            class="camera-pip is-hidden"
+            id="cameraPip"
+            type="button"
+            aria-label="隐藏摄像头预览"
+            aria-hidden="true"
+            tabindex="-1"
+            title="点按收起预览"
+          >
+            <video
+              class="camera-video"
+              id="cameraVideo"
+              autoplay
+              muted
+              playsinline
+              disablepictureinpicture
+              aria-hidden="true"
+            ></video>
+            <span class="pip-badge" aria-hidden="true"><i></i>LIVE</span>
+            <span class="pip-collapse" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M3.5 12c3.2-4.2 6-6 8.5-6s5.3 1.8 8.5 6c-3.2 4.2-6 6-8.5 6s-5.3-1.8-8.5-6Z" />
+                <circle cx="12" cy="12" r="2.4" />
+                <path d="M4.2 4.2 19.8 19.8" />
+              </svg>
+            </span>
+          </button>
+
+          <div class="sim-card" id="simCard" hidden>
+            <div class="sim-head">
+              <span class="sim-badge">SIM</span>
+              <span class="sim-title">模拟光</span>
+              <span class="sim-manual">手动</span>
+            </div>
+            <div class="sim-palette" id="simPalette" role="group" aria-label="模拟光颜色"></div>
+            <label class="sim-brightness">
+              <span class="sim-brightness-row">
+                <span>亮度</span>
+                <output id="simBrightnessValue" for="simBrightness">0.62</output>
+              </span>
+              <input
+                id="simBrightness"
+                type="range"
+                min="0"
+                max="100"
+                step="1"
+                value="62"
+                aria-label="模拟光亮度"
+              />
+            </label>
+          </div>
+
+          <div class="connect-card" id="connectCard" role="status">
+            <div class="connect-spinner" aria-hidden="true"></div>
+            <p class="connect-title">正在请求镜头</p>
+            <p class="connect-copy">请允许使用摄像头，<br />让现实的光照进花园</p>
+          </div>
         </div>
       </header>
 
-      <section
-        class="camera-gate"
-        id="cameraGate"
-        data-state="loading"
-        aria-label="摄像头状态"
-      >
-        <div class="gate-orb" id="gateOrb" aria-hidden="true">
-          <svg
-            viewBox="0 0 32 32"
-            width="31"
-            height="31"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M5.8 11.6h3.1l1.7-2.7h10.8l1.7 2.7h3.1a2.2 2.2 0 0 1 2.2 2.2v9.3a2.2 2.2 0 0 1-2.2 2.2H5.8a2.2 2.2 0 0 1-2.2-2.2v-9.3a2.2 2.2 0 0 1 2.2-2.2Z" />
-            <circle cx="16" cy="18.4" r="4.1" />
+      <section class="hud" aria-label="生态状态">
+        <div class="tip-row">
+          <svg class="tip-mark" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M10 1.5c.6 4.7 2.2 6.3 6.9 6.9-4.7.6-6.3 2.2-6.9 6.9-.6-4.7-2.2-6.3-6.9-6.9 4.7-.6 6.3-2.2 6.9-6.9Z" />
           </svg>
+          <p id="careTip">让现实的光，慢慢住进花园。</p>
         </div>
-        <h2 class="gate-title" id="gateTitle">正在开启摄像头</h2>
-        <p class="gate-copy" id="gateCopy">
-          请允许浏览器访问摄像头 画面仅在本机分析，不会上传
-        </p>
-        <button class="gate-action" id="gateAction" type="button" hidden>
-          重新开启
-        </button>
+
+        <div class="stats" role="group" aria-label="珊瑚、水草、氧气和生态平衡">
+          <div class="stat">
+            <div class="stat-top">
+              <span class="stat-name"><i class="stat-dot stat-dot--coral"></i>珊瑚</span>
+              <span class="stat-value"><b id="statCoral">82</b><i>%</i></span>
+            </div>
+            <span class="stat-bar"><i class="stat-fill stat-fill--coral" id="barCoral"></i></span>
+          </div>
+          <div class="stat">
+            <div class="stat-top">
+              <span class="stat-name"><i class="stat-dot stat-dot--plant"></i>水草</span>
+              <span class="stat-value"><b id="statPlant">79</b><i>%</i></span>
+            </div>
+            <span class="stat-bar"><i class="stat-fill stat-fill--plant" id="barPlant"></i></span>
+          </div>
+          <div class="stat">
+            <div class="stat-top">
+              <span class="stat-name"><i class="stat-dot stat-dot--oxygen"></i>氧气</span>
+              <span class="stat-value"><b id="statOxygen">68</b><i>%</i></span>
+            </div>
+            <span class="stat-bar"><i class="stat-fill stat-fill--oxygen" id="barOxygen"></i></span>
+          </div>
+          <div class="stat">
+            <div class="stat-top">
+              <span class="stat-name"><i class="stat-dot stat-dot--balance"></i>平衡</span>
+              <span class="stat-value"><b id="statBalance">77</b><i>%</i></span>
+            </div>
+            <span class="stat-bar"><i class="stat-fill stat-fill--balance" id="barBalance"></i></span>
+          </div>
+        </div>
+        <p class="disclaimer">画面亮度与色彩倾向 · 非光谱测量</p>
       </section>
 
-      <section class="dashboard" aria-label="实时画面亮度与颜色分析">
-        <div class="feedback-head">
-          <span class="feedback-label">
-            <span class="feedback-mark" aria-hidden="true"></span>
-            实时反馈
-          </span>
-          <span class="feedback-meta" id="feedbackMeta">准备中</span>
+      <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+      <div class="boot" id="boot">
+        <div class="boot-inner">
+          <p class="boot-kicker">LIGHT AQUARIUM</p>
+          <h2 class="boot-title">光感水下花园</h2>
+          <span class="boot-line" aria-hidden="true"></span>
+          <p class="boot-copy">正在让海水亮起来</p>
         </div>
-
-        <p class="feedback-text" id="feedbackText">正在读取画面…</p>
-
-        <div class="metrics">
-          <article class="metric metric--light">
-            <div class="metric-head">
-              <span class="metric-label">亮度</span>
-              <span class="metric-tag" id="brightnessTag">— / 5 档</span>
-            </div>
-            <div class="brightness-row">
-              <span class="brightness-number" id="brightnessValue">--</span>
-              <span class="brightness-unit">/100</span>
-            </div>
-            <div
-              class="light-meter"
-              id="lightMeter"
-              role="meter"
-              aria-label="画面亮度"
-              aria-valuemin="0"
-              aria-valuemax="100"
-              aria-valuenow="0"
-              aria-valuetext="等待画面"
-            ></div>
-          </article>
-
-          <article class="metric metric--color">
-            <div class="metric-head">
-              <span class="metric-label">主要颜色</span>
-            </div>
-            <div class="color-row">
-              <span class="swatch" id="swatch" aria-hidden="true"></span>
-              <span class="color-name" id="colorName">—</span>
-            </div>
-            <div class="color-meta" id="colorMeta">等待画面</div>
-          </article>
-        </div>
-
-        <div class="palette-head">
-          <span class="palette-label">七色分布</span>
-          <span class="palette-hint" id="paletteHint">彩色区域</span>
-        </div>
-        <div
-          class="palette"
-          id="palette"
-          role="img"
-          aria-label="七种颜色占比"
-        ></div>
-
-        <p
-          class="sr-only"
-          id="srStatus"
-          role="status"
-          aria-live="polite"
-          aria-atomic="true"
-        ></p>
-      </section>
+      </div>
     </main>
 
     <noscript>
-      <div class="no-script">需要启用 JavaScript 才能调用摄像头并分析画面。</div>
+      <div class="no-script">需要启用 JavaScript 才能进入光感水下花园。</div>
     </noscript>
 
-    <script src="perception.js" defer></script>
-    <script src="app.js" defer></script>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>

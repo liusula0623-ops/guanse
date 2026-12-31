@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380">
+  <defs>
+    <clipPath id="moonBody">
+      <path d="M236 198 C252 130 326 95 412 96 C494 97 560 139 590 186 C602 198 604 210 594 220 C558 261 495 293 424 296 C342 299 278 271 240 229 Z"/>
+    </clipPath>
+    <linearGradient id="moonTailTop" x1="1" y1="0.5" x2="0" y2="0.4">
+      <stop offset="0" stop-color="#4C9CA4"/>
+      <stop offset="1" stop-color="#81C8C1"/>
+    </linearGradient>
+    <linearGradient id="moonTailBottom" x1="1" y1="0.4" x2="0" y2="0.6">
+      <stop offset="0" stop-color="#3D8796"/>
+      <stop offset="1" stop-color="#67B5B8"/>
+    </linearGradient>
+    <linearGradient id="moonFin" x1="0.4" y1="1" x2="0.6" y2="0">
+      <stop offset="0" stop-color="#3E8A98" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#83C8C3" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- flowing tail -->
+  <path d="M238 198 C198 176 149 128 66 108 C100 143 108 177 82 203 C130 200 184 206 238 208 Z" fill="url(#moonTailTop)"/>
+  <path d="M240 205 C197 223 164 269 94 304 C123 268 118 242 92 222 C140 221 188 215 240 211 Z" fill="url(#moonTailBottom)"/>
+  <path d="M226 201 C178 186 136 158 98 136" fill="none" stroke="#E8E1C7" stroke-width="3.2" stroke-linecap="round" opacity="0.28"/>
+  <path d="M225 207 C183 225 150 252 118 278" fill="none" stroke="#E8E1C7" stroke-width="3.2" stroke-linecap="round" opacity="0.25"/>
+  <path d="M220 202 C174 202 136 205 104 212" fill="none" stroke="#1A4E67" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+
+  <!-- big sail dorsal fin -->
+  <path d="M326 105 C341 48 398 32 460 91 C415 82 385 95 364 123 Z" fill="url(#moonFin)"/>
+  <path d="M340 101 C356 62 388 49 424 68" fill="none" stroke="#DDECDD" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <path d="M378 270 C391 294 409 312 433 323 C411 313 388 294 370 275 Z" fill="#4D99A4" opacity="0.85"/>
+
+  <!-- body -->
+  <path d="M236 198 C252 130 326 95 412 96 C494 97 560 139 590 186 C602 198 604 210 594 220 C558 261 495 293 424 296 C342 299 278 271 240 229 Z" fill="#1F5F78"/>
+
+  <g clip-path="url(#moonBody)">
+    <path d="M230 232 C296 263 364 285 433 282 C503 279 556 251 598 220 L612 342 L218 342 Z" fill="#2B7886"/>
+    <path d="M229 227 C282 270 357 304 434 304 C506 304 562 271 602 231 L612 336 L218 336 Z" fill="#143E58" opacity="0.5"/>
+    <path d="M238 155 C306 105 395 91 474 107 C528 118 567 145 590 177 L592 110 L232 116 Z" fill="#0F354F" opacity="0.48"/>
+    <path d="M246 205 C302 162 388 144 470 154 C527 161 566 177 592 197" fill="none" stroke="#8AC7BE" stroke-width="5" stroke-linecap="round" opacity="0.34"/>
+    <path d="M282 168 C318 137 367 122 416 124" fill="none" stroke="#F1E4C9" stroke-width="7" stroke-linecap="round" opacity="0.58"/>
+    <path d="M318 225 C368 211 425 211 483 223" fill="none" stroke="#123B54" stroke-width="3.5" stroke-linecap="round" opacity="0.3"/>
+
+    <!-- scales, restrained -->
+    <g fill="none" stroke="#0E344D" stroke-width="3" stroke-linecap="round" opacity="0.23">
+      <path d="M320 185 c9 7 20 7 29 0"/>
+      <path d="M360 172 c9 7 20 7 29 0"/>
+      <path d="M401 168 c9 7 20 7 29 0"/>
+      <path d="M442 174 c9 7 20 7 29 0"/>
+      <path d="M481 186 c9 7 20 7 29 0"/>
+      <path d="M343 212 c9 7 20 7 29 0"/>
+      <path d="M384 202 c9 7 20 7 29 0"/>
+      <path d="M425 204 c9 7 20 7 29 0"/>
+      <path d="M466 214 c9 7 20 7 29 0"/>
+    </g>
+
+    <!-- cream constellation and a warm coral accent -->
+    <g fill="#F2E4C9">
+      <circle cx="295" cy="190" r="4.3" opacity="0.8"/>
+      <circle cx="329" cy="180" r="3.2" opacity="0.7"/>
+      <circle cx="381" cy="146" r="4" opacity="0.75"/>
+      <circle cx="426" cy="139" r="2.8" opacity="0.7"/>
+      <circle cx="460" cy="165" r="3.6" opacity="0.65"/>
+      <circle cx="500" cy="156" r="2.5" opacity="0.7"/>
+      <circle cx="551" cy="177" r="3" opacity="0.66"/>
+    </g>
+    <circle cx="402" cy="235" r="6.5" fill="#D98A6D" opacity="0.85"/>
+    <circle cx="417" cy="240" r="2.7" fill="#F2E4C9" opacity="0.65"/>
+  </g>
+
+  <!-- pectoral fins -->
+  <path d="M414 229 C437 245 458 267 468 291 C439 279 415 261 396 242 Z" fill="#79C0BA" opacity="0.78"/>
+  <path d="M419 234 C437 248 451 265 459 280" fill="none" stroke="#DBEEDF" stroke-width="2.8" stroke-linecap="round" opacity="0.35"/>
+  <path d="M452 238 C464 250 474 263 480 276 C466 265 452 253 442 242 Z" fill="#5CA8AE" opacity="0.6"/>
+
+  <!-- face -->
+  <path d="M585 208 C575 213 566 213 558 209" fill="none" stroke="#0B2A40" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M504 167 C519 158 535 160 547 171" fill="none" stroke="#79BAB7" stroke-width="3" stroke-linecap="round" opacity="0.38"/>
+  <circle cx="520" cy="185" r="9.2" fill="#E9E2CA"/>
+  <circle cx="521" cy="186" r="5.4" fill="#0B2333"/>
+  <circle cx="523" cy="183.6" r="1.7" fill="#F5E8D1" opacity="0.95"/>
+  <path d="M545 218 C557 219 570 218 580 214" fill="none" stroke="#88C3BD" stroke-width="2.6" stroke-linecap="round" opacity="0.38"/>
+</svg>
